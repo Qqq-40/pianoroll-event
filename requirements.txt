@@ -1,0 +1,7 @@
+accelerate
+numpy
+pypianoroll
+tensorboard
+torch
+tqdm
+transformers==4.51.3
